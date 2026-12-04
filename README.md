@@ -1,147 +1,108 @@
-# 🍞 Midnight Crust – Premium Animated Bakery Website
+<div align="center">
 
-A fully responsive, high-end, animated **bakery & cake website** built using **pure HTML, CSS, and JavaScript**.  
-The design is inspired by luxury food brands and focuses on **cinematic animations, emotional storytelling, and conversion-focused UI/UX**.
+  <a href="https://satyamkrjha.site">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=720&lines=Midnight%20Crust%20Bakery;Built%20by%20Satyam%20Kumar%20Jha%20%E2%80%94%20satyamkrjha.site" alt="Typing SVG" />
+  </a>
 
----
+  <br />
 
-## ✨ Live Preview
->https://sa50tyam11.github.io/Cake-Shop/
+  <a href="https://satyamkrjha.site">
+    <img src="https://img.shields.io/badge/PORTFOLIO-SATYAMKRJHA.SITE-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://senostudio.in">
+    <img src="https://img.shields.io/badge/SENO_STUDIO-SENOSTUDIO.IN-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SENO Studio" />
+  </a>
+  <a href="https://sa50tyam11.github.io/Cake-Shop/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-VISIT_SITE-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+  </a>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Tech Badge" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="Tech Badge" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Tech Badge" />
 
----
-
-## 📸 Project Preview
-> Add screenshots of:
-- Hero Section  
-- Chef Pick Spotlight  
-- Product Grid  
-- Cart Modal  
-- Mobile View  
-
----
-
-## 🚀 Features
-
-### 🎬 Visual & Animation Features
-- Cinematic hero **letter-by-letter text animation**
-- **Moving luxury background light**
-- Floating **flour dust particle animation**
-- **Parallax scroll** on hero product image
-- Advanced **scroll reveal with blur → sharp transition**
-- **Staggered product card animation**
-- **Call-to-action pulse animation** on buy buttons
-- Spotlight product **zoom hover animation**
-- Animated **scroll progress indicator**
-- Smooth **modal popup animation**
+</div>
 
 ---
 
-### 🛒 Shopping Experience
-- Add-to-cart system
-- Live cart counter update
-- Animated cart modal popup
-- “Chef Pick” featured product
-- Conversion-focused UI layout
+<h2 align="center">✦ What is Midnight Crust Bakery?</h2>
+
+```text
+ ██████╗ █████╗ ██╗  ██╗███████╗      ███████╗██╗  ██╗ ██████╗ ██████╗ 
+██╔════╝██╔══██╗██║ ██╔╝██╔════╝      ██╔════╝██║  ██║██╔═══██╗██╔══██╗
+██║     ███████║█████╔╝ █████╗  █████╗███████╗███████║██║   ██║██████╔╝
+██║     ██╔══██║██╔═██╗ ██╔══╝  ╚════╝╚════██║██╔══██║██║   ██║██╔═══╝ 
+╚██████╗██║  ██║██║  ██╗███████╗      ███████║██║  ██║╚██████╔╝██║     
+ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝      ╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═╝     
+```
+
+> **Midnight Crust Bakery** (*Cake-Shop*) is a responsive, animated bakery & cake storefront built with **HTML, CSS, and JavaScript**, complete with an interactive cart and an `admin.html` management view.
 
 ---
 
-### 📱 Responsive Design
-- Fully responsive for:
-  - Desktop
-  - Tablet
-  - Mobile
-- Mobile-friendly layout & touch interactions
+## 🎯 Core Highlights
+
+| 🍰 Storefront & Cart | 🛠️ Admin Panel Included | 🎬 Rich Animations |
+| :---: | :---: | :---: |
+| Hero showcase, chef-pick spotlight, product grid, and interactive cart modal. | Dedicated `admin.html`, `admin.css`, and `admin.js` interface for managing items. | Smooth CSS transitions and visual storytelling tailored for artisan food brands. |
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Features
 
-- **HTML5**
-- **CSS3**
-- **Vanilla JavaScript**
-- No frameworks
-- No libraries
-- No React
+- **Animated Bakery Storefront:** Showcase of handcrafted cakes and pastries in `index.html`
+- **Interactive Cart Flow:** Add/update items cleanly on the frontend via `script.js`
+- **Separate Admin Interface:** Built-in `admin.html` dashboard for catalog operations
 
 ---
 
-## 📁 Project Structure
+## ⚡ Tech Stack
 
-
-midnight-crust/
-│
-├── index.html
-├── styles.css
-├── script.js
-└── images/
-├── main-bread.jpg
-├── wholegrain.jpg
-├── multigrain.jpg
-├── berry-puff.jpg
-└── baguette.jpg
+- **Core:** HTML5, CSS3, Vanilla JavaScript
+- **Hosting:** GitHub Pages
 
 ---
 
-## ⚙️ How to Run Locally
+## 🗂️ Project Structure
 
-1. Download or clone this repository
-2. Open the project folder
-3. Open `index.html` in your browser
-4. Done ✅ — no build tools required
-
----
-
-## 🌐 Deployment (GitHub Pages)
-
-1. Push the project to GitHub
-2. Go to:
-Repository → Settings → Pages
-3. Select:
-Branch: main
-Folder: /
-4. Save
-5. Your site will be live at:
-https://your-username.github.io/repo-name/
+```text
+Cake-Shop/
+├── assets/                 # Bakery & cake product images
+├── index.html              # Storefront landing page
+├── style.css & script.js   # Storefront styles & cart logic
+├── admin.html              # Admin management page
+└── admin.css & admin.js    # Admin UI styles & logic
+```
 
 ---
 
-## 🎯 Learning Outcomes
+## 🚀 Quick Start
 
-- Advanced CSS animations & transitions
-- IntersectionObserver for scroll effects
-- Parallax scrolling implementation
-- UI/UX conversion design principles
-- Modal & cart logic
-- Performance-friendly animation techniques
-- Responsive grid systems
-- Real-world premium brand layout structuring
+```bash
+git clone https://github.com/sa50tyam11/Cake-Shop.git
+cd Cake-Shop
+open index.html
+```
 
 ---
 
-## 📌 Future Enhancements
+## 👨‍💻 Made By
 
-- Full checkout page
-- Price total calculation
-- LocalStorage cart persistence
-- Payment gateway integration
-- Backend integration (Node / Firebase)
-- Admin panel for products
-- AI-based featured product rotation
+<div align="center">
 
----
+### **Satyam Kumar Jha**
+*Full-Stack Developer & Founder of SENO Studio*
 
-## 🙌 Credits
-
-- Design & Development: SATYAM KR JHA
-- Images: Unsplash / Pexels / Pixabay (free stock)
-- Typography: Google Fonts
-
----
-
-## 📜 License
-
-This project is open-source and free to use for learning & portfolio purposes.
+<a href="https://satyamkrjha.site">
+  <img src="https://img.shields.io/badge/Visit_Portfolio-satyamkrjha.site-6C63FF?style=for-the-badge&logo=safari&logoColor=white" alt="Satyam Kumar Jha Portfolio" />
+</a>
+<a href="https://senostudio.in">
+  <img src="https://img.shields.io/badge/SENO_Studio-senostudio.in-84CC16?style=for-the-badge&logo=sparkles&logoColor=black" alt="SENO Studio" />
+</a>
+<a href="https://github.com/sa50tyam11">
+  <img src="https://img.shields.io/badge/GitHub-sa50tyam11-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
 ---
 
-⭐ If you like this project, don’t forget to star the repository!
+<sub>Crafted with intention by <a href="https://satyamkrjha.site"><b>Satyam Kumar Jha</b></a> · <a href="https://senostudio.in"><b>SENO Studio</b></a></sub>
+
+</div>
